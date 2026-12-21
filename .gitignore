@@ -1,0 +1,26 @@
+# Environments and Python build/test output
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+# Credentials, sessions and personal datasets
+.env
+.env.*
+!.env.example
+*.db
+*.db-*
+*.sqlite*
+cookies*.json
+UIT_Courses/
+zalo_media/
+.cache/
+# Editors and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
